@@ -1,0 +1,3 @@
+# Place raster images here (webp/png/jpg).
+# Reference them with relative paths and lazy-load below-the-fold images:
+# <img src="./images/photo.webp" alt="..." loading="lazy" decoding="async" width="800" height="600">

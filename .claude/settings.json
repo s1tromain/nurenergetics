@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "C:\\Users\\johnc\\AppData\\Local\\Temp"
+    ],
+    "allow": [
+      "PowerShell(& 'C:\\\\Users\\\\johnc\\\\AppData\\\\Local\\\\Temp\\\\nur-gen-assets.ps1')"
+    ]
+  }
+}
